@@ -1,0 +1,3 @@
+Welcome to the FoxdropProject wiki!
+
+Today I learned an important fact. The only thing needed for PHP code to be included in an .html file, is to add a .htaccess file in a common directory. I have been wondering about this for a long time but never taken the time to do the research on it. On the top of this repository page it said that 75% of all files were PHP code. This was always so misleading since other web development projects created by other people do not average this percentage when using PHP as the server-side language. The more you know.
